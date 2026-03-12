@@ -1,0 +1,15 @@
+/workspaces/egz/bin/Debug/net10.0/egz
+/workspaces/egz/bin/Debug/net10.0/egz.deps.json
+/workspaces/egz/bin/Debug/net10.0/egz.runtimeconfig.json
+/workspaces/egz/bin/Debug/net10.0/egz.dll
+/workspaces/egz/bin/Debug/net10.0/egz.pdb
+/workspaces/egz/obj/Debug/net10.0/egz.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/egz/obj/Debug/net10.0/egz.AssemblyInfoInputs.cache
+/workspaces/egz/obj/Debug/net10.0/egz.AssemblyInfo.cs
+/workspaces/egz/obj/Debug/net10.0/egz.csproj.CoreCompileInputs.cache
+/workspaces/egz/obj/Debug/net10.0/egz.sourcelink.json
+/workspaces/egz/obj/Debug/net10.0/egz.dll
+/workspaces/egz/obj/Debug/net10.0/refint/egz.dll
+/workspaces/egz/obj/Debug/net10.0/egz.pdb
+/workspaces/egz/obj/Debug/net10.0/egz.genruntimeconfig.cache
+/workspaces/egz/obj/Debug/net10.0/ref/egz.dll
